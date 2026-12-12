@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdul Samad | Portfolio Project | Multi-column layout gallery</title>
+    <meta name="description" content="A gallery of responsive multi-column layouts">
+
+    <!-- Tailwind CSS (include once per page) -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- All the page's CSS goes in this one style element. -->
+    <style type="text/tailwindcss">
+
+        /* ===== Google Fonts ===== */
+        .section-selector-1 h2 {
+            font-family: 'Saira Condensed', sans-serif;
+            letter-spacing: 2px;
+        }
+        .section-selector-1 p {
+            font-family: 'Saira Condensed', sans-serif;
+            letter-spacing: 1px;
+            font-weight: 400;
+        }
+        .section-selector-2 { font-family: 'Playfair Display', serif }
+        .section-selector-3 { font-family: 'Inter', sans-serif }
+
+        /* ===== Shared button style ===== */
+        .btn {
+            @apply inline-flex items-center justify-center border-2 border-transparent px-7 py-3 text-base font-semibold no-underline transition-colors duration-200 focus-visible:outline-offset-4;
+        }
+
+    </style>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;400;700&family=Playfair+Display:wght@400;700&family=Saira+Condensed:wght@700&display=swap" rel="stylesheet">
+
+</head>
+
+
+<body>
+
+    <!-- Pastes sections of main content below -->
+    <main>
+
+        <!-- ============ Section 1: Split text and image (bubblegum) ============ -->
+        <section class="section-selector-1 w-full bg-pink-400 px-8 py-12 lg:px-12 xl:py-20">
+            <div class="mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-16">
+
+                <div class="w-full">
+                    <h2 class="text-6xl font-bold leading-none text-black md:text-7xl xl:text-8xl">Pay your way, every time</h2>
+                    <p class="mt-6 text-2xl leading-snug text-black md:text-3xl">One card for everything you buy, in store or online. No hidden fees, no waiting, and instant alerts every time you spend.</p>
+                    <p class="mt-4 text-2xl leading-snug text-black md:text-3xl">Apply in minutes and start using it today.</p>
+                    <div class="mt-8">
+                        <a href="#" class="btn rounded-full bg-black text-white hover:bg-yellow-300 hover:text-black">Get your card</a>
+                    </div>
+                </div>
+
+                <div class="order-first lg:order-none">
+                    <img class="block h-auto w-full rounded-3xl border-4 border-black" src="assets/img/800x480-credit-card.jpg" alt="Gloved hands holding a credit card above a smartphone" loading="lazy" decoding="async">
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ============ Section 2: Three columns (luxury, white) ============ -->
+        <section class="section-selector-2 w-full bg-white px-8 py-12 lg:px-12 xl:py-20">
+
+            <div class="mx-auto mb-12 w-full text-center md:mb-16 md:max-w-[64ch] lg:max-w-[80ch]">
+                <h2 class="text-4xl font-bold tracking-tight text-black md:text-5xl xl:text-6xl">Hand-poured candles</h2>
+                <p class="mt-3 text-xl leading-normal text-black md:text-2xl">Small-batch soy candles in amber glass, made to turn any evening into something special.</p>
+            </div>
+
+            <div class="mx-auto grid w-full max-w-[460px] grid-cols-1 gap-12 lg:max-w-[1356px] lg:grid-cols-3 lg:gap-x-16">
+
+                <article class="flex flex-col">
+                    <img class="block h-auto w-full" src="assets/img/candle-1.jpg" alt="Gin and tonic candle burning on a wooden slice over a tartan blanket" loading="lazy" decoding="async">
+                    <div class="flex flex-1 flex-col">
+                        <h3 class="mt-5 text-2xl font-normal leading-snug text-black xl:text-3xl">Gin + Tonic</h3>
+                        <p class="mt-2 text-lg leading-normal text-black xl:text-xl">Crisp juniper, fresh lime and a splash of tonic. A bright, lively scent for sociable nights.</p>
+                        <div class="mt-auto pt-6">
+                            <a href="#" class="btn bg-black text-white hover:bg-neutral-700">Shop now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="flex flex-col">
+                    <img class="block h-auto w-full" src="assets/img/candle-2.jpg" alt="Spiced apple strudel candle resting on a book next to grapes" loading="lazy" decoding="async">
+                    <div class="flex flex-1 flex-col">
+                        <h3 class="mt-5 text-2xl font-normal leading-snug text-black xl:text-3xl">Spiced Apple Strudel</h3>
+                        <p class="mt-2 text-lg leading-normal text-black xl:text-xl">Baked apple, cinnamon and warm pastry. Comfort in a jar for cold afternoons.</p>
+                        <div class="mt-auto pt-6">
+                            <a href="#" class="btn bg-black text-white hover:bg-neutral-700">Shop now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="flex flex-col">
+                    <img class="block h-auto w-full" src="assets/img/candle-3.jpg" alt="A collection of candles in amber jars and gold tins" loading="lazy" decoding="async">
+                    <div class="flex flex-1 flex-col">
+                        <h3 class="mt-5 text-2xl font-normal leading-snug text-black xl:text-3xl">The Wellness Collection</h3>
+                        <p class="mt-2 text-lg leading-normal text-black xl:text-xl">Restore, relax, renew, refresh and rejuvenate. Five calming scents in jars and travel tins.</p>
+                        <div class="mt-auto pt-6">
+                            <a href="#" class="btn bg-black text-white hover:bg-neutral-700">Shop now</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- ============ Section 3: Three columns (dark theme) ============ -->
+        <section class="section-selector-3 w-full bg-slate-900 px-8 py-12 lg:px-12 xl:py-20">
+
+            <div class="mx-auto mb-12 w-full text-center md:mb-16 md:max-w-[64ch] lg:max-w-[80ch]">
+                <h2 class="text-4xl font-bold tracking-tight text-sky-400 md:text-5xl xl:text-6xl">Built for the way you work</h2>
+                <p class="mt-3 text-xl leading-normal text-slate-300 md:text-2xl">Plan, share and finish projects together, wherever your team happens to be.</p>
+            </div>
+
+            <div class="mx-auto grid w-full max-w-[460px] grid-cols-1 gap-12 lg:max-w-[1356px] lg:grid-cols-3 lg:gap-x-16">
+
+                <article class="flex flex-col">
+                    <img class="block h-auto w-full" src="assets/img/460x300-trans-couple-coffee.png" alt="Two people chatting over coffee at a small table" loading="lazy" decoding="async">
+                    <h3 class="mt-5 text-2xl font-bold leading-snug text-sky-400 xl:text-3xl">Work together</h3>
+                    <p class="mt-2 text-lg leading-normal text-slate-300 xl:text-xl">Invite your team, share ideas in real time and keep every conversation next to the work it belongs to.</p>
+                </article>
+
+                <article class="flex flex-col">
+                    <img class="block h-auto w-full" src="assets/img/460x300-trans-man-laptop.png" alt="Man smiling behind an open laptop" loading="lazy" decoding="async">
+                    <h3 class="mt-5 text-2xl font-bold leading-snug text-sky-400 xl:text-3xl">Focus on your tasks</h3>
+                    <p class="mt-2 text-lg leading-normal text-slate-300 xl:text-xl">A clear, distraction-free view of what needs doing today, so you can get on with it.</p>
+                </article>
+
+                <article class="flex flex-col">
+                    <img class="block h-auto w-full" src="assets/img/460x300-trans-woman-smiling.png" alt="Smiling woman with long auburn hair" loading="lazy" decoding="async">
+                    <h3 class="mt-5 text-2xl font-bold leading-snug text-sky-400 xl:text-3xl">Loved by customers</h3>
+                    <p class="mt-2 text-lg leading-normal text-slate-300 xl:text-xl">Thousands of people rely on us every day. Join them and see how much time you get back.</p>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- ============ Section 4: Four columns (text only) ============ -->
+        <section class="section-selector-4 w-full bg-white px-8 py-12 lg:px-12 xl:py-20">
+
+            <div class="mx-auto mb-12 w-full max-w-[460px] text-left md:mb-16 md:max-w-[1356px]">
+                <h2 class="text-4xl font-bold tracking-tight text-slate-900 md:text-5xl xl:text-6xl">Why choose us</h2>
+            </div>
+
+            <div class="mx-auto grid w-full max-w-[460px] grid-cols-1 gap-12 md:max-w-[1356px] md:grid-cols-2 md:gap-x-8 md:gap-y-12 xl:grid-cols-4 xl:gap-x-12">
+
+                <article class="flex flex-col">
+                    <h3 class="text-2xl font-bold leading-snug text-slate-900">Fast delivery</h3>
+                    <p class="mt-2 text-lg leading-normal text-slate-700 md:text-xl">Most orders leave our warehouse the same day and arrive within two working days.</p>
+                </article>
+
+                <article class="flex flex-col">
+                    <h3 class="text-2xl font-bold leading-snug text-slate-900">Fair prices</h3>
+                    <p class="mt-2 text-lg leading-normal text-slate-700 md:text-xl">Quality products at honest prices, with no surprise charges at checkout.</p>
+                </article>
+
+                <article class="flex flex-col">
+                    <h3 class="text-2xl font-bold leading-snug text-slate-900">Easy returns</h3>
+                    <p class="mt-2 text-lg leading-normal text-slate-700 md:text-xl">Changed your mind? Send it back within 30 days for a full refund.</p>
+                </article>
+
+                <article class="flex flex-col">
+                    <h3 class="text-2xl font-bold leading-snug text-slate-900">Friendly support</h3>
+                    <p class="mt-2 text-lg leading-normal text-slate-700 md:text-xl">Real people answer your questions by phone, email and chat, seven days a week.</p>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- ============ Section 5: Three columns (different card colours) ============ -->
+        <section class="section-selector-5 w-full bg-white px-8 py-12 lg:px-12 xl:py-20">
+
+            <div class="mx-auto mb-12 w-full text-center md:mb-16 md:max-w-[64ch] lg:max-w-[80ch]">
+                <h2 class="text-4xl font-bold tracking-tight text-slate-900 md:text-5xl xl:text-6xl">Choose your plan</h2>
+                <p class="mt-3 text-xl leading-normal text-slate-700 md:text-2xl">Simple options that grow with you. Change or cancel at any time.</p>
+            </div>
+
+            <div class="mx-auto grid w-full max-w-[460px] grid-cols-1 gap-8 lg:max-w-[1356px] lg:grid-cols-3 lg:gap-10">
+
+                <article class="flex flex-col rounded-xl bg-rose-200 p-8">
+                    <h3 class="text-2xl font-bold leading-snug text-slate-900 xl:text-3xl">Starter</h3>
+                    <p class="mt-2 text-lg leading-normal text-slate-800 xl:text-xl">Everything you need to get going, for individuals and small side projects.</p>
+                    <div class="mt-auto pt-6">
+                        <a href="#" class="btn rounded-lg bg-slate-900 text-white hover:bg-slate-700">Choose Starter</a>
+                    </div>
+                </article>
+
+                <article class="flex flex-col rounded-xl bg-amber-200 p-8">
+                    <h3 class="text-2xl font-bold leading-snug text-slate-900 xl:text-3xl">Standard</h3>
+                    <p class="mt-2 text-lg leading-normal text-slate-800 xl:text-xl">More space, more features and priority support for growing teams.</p>
+                    <div class="mt-auto pt-6">
+                        <a href="#" class="btn rounded-lg bg-slate-900 text-white hover:bg-slate-700">Choose Standard</a>
+                    </div>
+                </article>
+
+                <article class="flex flex-col rounded-xl bg-sky-200 p-8">
+                    <h3 class="text-2xl font-bold leading-snug text-slate-900 xl:text-3xl">Premium</h3>
+                    <p class="mt-2 text-lg leading-normal text-slate-800 xl:text-xl">Unlimited everything, plus a dedicated manager to help you get the most from it.</p>
+                    <div class="mt-auto pt-6">
+                        <a href="#" class="btn rounded-lg bg-slate-900 text-white hover:bg-slate-700">Choose Premium</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

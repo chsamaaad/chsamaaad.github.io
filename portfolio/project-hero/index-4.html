@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mary Smith | Portfolio | Sample Hero Block Layout 4</title>
+    <meta name="description" content="Gallery of hero block layouts.">
+
+    <!-- Preload the hero image so it appears as soon as possible -->
+    <link rel="preload" as="image" href="assets/img/hair.png">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style type="text/tailwindcss">
+
+        /* Paste CSS styles here */
+
+/* ===== Hero (split) ===== */
+
+@layer components {
+
+    .hero {
+        @apply flex w-full items-center justify-center px-6 py-16 md:px-12 md:py-20;
+    }
+
+    /* Two columns from lg (1024px): text and image side by side,
+       vertically centred. Below lg they stack, text first. */
+    .hero-split-grid {
+        @apply mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-16;
+    }
+
+    .hero-content {
+        @apply w-full min-w-0;
+    }
+
+    /* Image: fills its column at its natural 4:3 shape */
+    .hero-split-image {
+        @apply block h-auto w-full;
+    }
+
+    .hero-min-height {
+        @apply min-h-[480px] md:min-h-[85vh];
+    }
+
+    .hero h1 {
+        @apply font-sans text-4xl font-normal leading-[1.1] tracking-tight md:text-5xl xl:text-6xl;
+        overflow-wrap: anywhere;
+        white-space: pre-wrap;
+    }
+
+    .hero h2 {
+        @apply mt-6 font-sans text-lg font-normal leading-snug md:text-xl;
+        overflow-wrap: anywhere;
+        white-space: pre-wrap;
+    }
+
+    /* Buttons: links styled as buttons */
+    .hero-buttons {
+        @apply mt-10 flex flex-wrap gap-4 md:gap-x-6;
+    }
+
+    .hero-button {
+        @apply inline-flex items-center justify-center gap-2 border-2 border-transparent px-7 py-3 text-base font-semibold no-underline transition-colors duration-200 focus-visible:outline-offset-4;
+    }
+
+    .hero-button-secondary {
+        @apply bg-transparent;
+    }
+
+    /* Google Font styling for hero h1 */
+    header h1 {
+        font-family: 'Playfair Display', serif;
+        letter-spacing: -4px;
+        font-weight: 400;
+    }
+
+}
+
+    </style>
+
+	<!-- Google Fonts -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+
+
+</head>
+
+
+<body>
+
+        <!-- PASTE the hero block HTML under here -->
+<!-- Hero (split) -->
+<header class="hero hero-min-height bg-[#f8c8d0]">
+    <div class="hero-split-grid">
+
+        <div class="hero-split-media lg:order-1">
+            <img class="hero-split-image" src="assets/img/hair.png" alt="Claire's Hair stylist portrait" fetchpriority="high">
+        </div>
+
+        <div class="hero-content lg:order-2">
+            <span class="mb-4 inline-block rounded-full bg-[#7c58b8] px-4 py-1.5 text-sm font-medium text-white">
+                <strong class="font-bold">10%</strong> off all week
+            </span>
+            <h1 class="text-[#081d29]">Claire’s Hair</h1>
+            <h2 class="text-[#182633]">Our team of stylists offer the latest fashions and techniques.</h2>
+            <div class="hero-buttons">
+                <a href="#" class="hero-button hero-button-secondary rounded-lg border-[#b5485d] text-[#a63a4f] hover:bg-[#a63a4f]/10">Our salon &rsaquo;</a>
+                <a href="#" class="hero-button rounded-lg bg-[#a63a4f] text-white hover:bg-[#8e2f42]">Book now &rsaquo;</a>
+            </div>
+        </div>
+
+    </div>
+</header>
+
+		<!-- =============== Do not remove anything below this line ================= -->
+
+	<main>
+			<section class="w-full px-6 py-16 md:px-12 md:py-24 text-center">
+				<p class="text-xl"><a href="index-1.html" class="text-blue-800 underline underline-offset-6">Hero Block 1</a> | 
+				<a href="index-2.html" class="text-blue-800 underline underline-offset-6">Hero Block 2</a> | 
+				<a href="index-3.html" class="text-blue-800 underline underline-offset-6">Hero Block 3</a> | 
+				Hero Block 4 | 
+				<a href="index-5.html" class="text-blue-800 underline underline-offset-6">Hero Block 5</a></p>
+		</section>
+
+	</main>
+
+</body>
+</html>
