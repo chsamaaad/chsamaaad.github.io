@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mary Smith | Portfolio | Sample Hero Block Layout 2</title>
+    <title>Abdul Samad | Portfolio | Sample Hero Block Layout 2</title>
     <meta name="description" content="Gallery of hero block layouts.">
 
     <!-- Preload the hero image so it appears as soon as possible -->
@@ -21,13 +21,13 @@
 @layer components {
 
     .hero {
-        @apply flex w-full items-center justify-center px-6 py-16 md:px-12 md:py-20;
+        @apply flex w-full items-center justify-center px-6 py-16 md:px-12 lg:py-20;
     }
 
     /* Two columns from lg (1024px): text and image side by side,
        vertically centred. Below lg they stack, text first. */
     .hero-split-grid {
-        @apply mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-16;
+        @apply mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-10 lg:grid-cols-[1.05fr_1.15fr] lg:gap-16;
     }
 
     .hero-content {
@@ -40,28 +40,28 @@
     }
 
     .hero-min-height {
-        @apply min-h-[480px] md:min-h-[85vh];
+        @apply min-h-[480px] md:min-h-[78vh];
     }
 
     .hero h1 {
-        @apply font-sans text-4xl font-normal leading-[1.1] tracking-tight md:text-5xl xl:text-6xl;
+        @apply text-5xl leading-[1.02] md:text-6xl xl:text-[4.35rem];
         overflow-wrap: anywhere;
         white-space: pre-wrap;
     }
 
     .hero h2 {
-        @apply mt-6 font-sans text-lg font-normal leading-snug md:text-xl;
+        @apply mt-5 max-w-xl text-lg md:text-[1.3rem];
         overflow-wrap: anywhere;
         white-space: pre-wrap;
     }
 
     /* Buttons: links styled as buttons */
     .hero-buttons {
-        @apply mt-10 flex flex-wrap gap-4 md:gap-x-6;
+        @apply mt-9 flex flex-wrap gap-4 md:gap-x-6;
     }
 
     .hero-button {
-        @apply inline-flex items-center justify-center gap-2 border-2 border-transparent px-7 py-3 text-base font-semibold no-underline transition-colors duration-200 focus-visible:outline-offset-4;
+        @apply inline-flex items-center justify-center gap-2.5 border-2 border-transparent px-7 py-3 text-base font-medium no-underline transition-colors duration-200 focus-visible:outline-offset-4;
     }
 
     .hero-button-secondary {
@@ -76,10 +76,10 @@
     header h2 {
         font-family: 'Lato', sans-serif;
         font-weight: 400;
-        line-height: 1.4;
+        line-height: 1.45;
     }
 
-}
+
 
     </style>
 
@@ -95,14 +95,17 @@
 
     <!-- PASTE the hero block HTML under here -->
 <!-- Hero (split) -->
-<header class="hero hero-min-height bg-[#f8fafc]">
+<header class="hero hero-min-height bg-white">
     <div class="hero-split-grid">
 
         <div class="hero-content">
-            <h1 class="text-[#111827] tracking-[-0.04em]">Putting the tricks into <span class="text-[#00c853]">web analytics</span></h1>
+            <h1 class="text-[#0b192c] tracking-[-0.035em]">Putting the tricks into<br><span class="text-[#0ab957]">web analytics</span></h1>
             <h2 class="text-[#334155]">Snazzy Analytics helps you boost your business impact. Supports all modern JavaScript frameworks, including React, Vue, and Svelte.</h2>
             <div class="hero-buttons">
-                <a href="#" class="hero-button rounded-full bg-[#00c853] text-white hover:bg-[#00b048]">Try for free &rarr;</a>
+                <a href="#" class="hero-button rounded-full bg-[#0ab957] text-white hover:bg-[#089e4a]">
+                    <span>Try for free</span>
+                    <svg class="size-5 shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg>
+                </a>
             </div>
         </div>
 
