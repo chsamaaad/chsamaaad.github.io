@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -32,20 +31,67 @@
             font-family: "Neucha", sans-serif;
         }
 
-        /* Hero section */
-        .hero {
-            @apply flex min-h-[70vh] w-full items-center justify-center px-8 py-24 text-center text-white;
-            background-image: linear-gradient(rgb(0 0 0 / 0.4), rgb(0 0 0 / 0.4)), url('assets/img/smoothies-hero-image.jpg');
-            background-size: cover;
-            background-position: center;
-        }
+        /* ===== Hero (image background) ===== */
 
-        .hero h1 {
-            @apply text-6xl md:text-8xl font-normal;
-        }
+        @layer components {
 
-        .hero h2 {
-            @apply mt-6 text-2xl md:text-4xl font-normal;
+            /* Layers, bottom to top:
+               1. image   2. tinted overlay   3. headings */
+
+            .hero {
+                @apply relative isolate flex w-full items-center overflow-hidden px-8 py-16 md:px-12 md:py-20;
+            }
+
+            .hero-content {
+                @apply relative z-30 w-full max-w-5xl;
+            }
+
+            .hero-centre {
+                text-align: center;
+            }
+
+            .hero-centre .hero-content {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .hero-min-height {
+                @apply min-h-[480px] md:min-h-[85vh];
+            }
+
+            .hero h1 {
+                @apply text-5xl font-normal leading-[1.1] tracking-tight text-shadow-lg/30 md:text-7xl lg:text-8xl;
+                overflow-wrap: anywhere;
+                white-space: pre-wrap;
+            }
+
+            /* Larger H1: add hero-h1-large */
+            .hero h1.hero-h1-large {
+                @apply text-7xl md:text-8xl lg:text-9xl;
+            }
+
+            .hero h2 {
+                @apply mt-8 text-2xl font-normal leading-snug text-shadow-lg/30 md:text-3xl lg:text-4xl;
+                overflow-wrap: anywhere;
+                white-space: pre-wrap;
+            }
+
+            /* Larger H2: add hero-h2-large */
+            .hero h2.hero-h2-large {
+                @apply text-3xl md:text-4xl lg:text-5xl;
+            }
+
+            /* Image background */
+            .hero-image {
+                @apply absolute inset-0 z-0 bg-cover bg-center bg-no-repeat;
+                background-image: url("assets/img/smoothies-hero-image.jpg");
+            }
+
+            /* Tinted overlay */
+            .hero-overlay {
+                @apply pointer-events-none absolute inset-0 z-20;
+            }
+
         }
 
         /* Introduction section */
@@ -101,11 +147,15 @@
 
 <body>
 
-    <!-- Hero Section -->
-    <header class="hero">
-        <div>
-            <h1>Smooth Smoothies</h1>
-            <h2>Where flavour meets goodness.</h2>
+    <!-- Hero -->
+    <header class="hero hero-centre hero-min-height">
+        <!-- Preload hero background image -->
+        <link rel="preload" href="assets/img/smoothies-hero-image.jpg" as="image">
+        <div class="hero-image" aria-hidden="true"></div>
+        <div class="hero-overlay bg-black opacity-40" aria-hidden="true"></div>
+        <div class="hero-content">
+            <h1 class="hero-h1-large font-bold text-white tracking-[-0.050em]">Smooth Smoothies</h1>
+            <h2 class="hero-h2-large text-white tracking-[-0.025em]">Where flavour meets goodness.</h2>
         </div>
     </header>
 
@@ -114,8 +164,8 @@
         <!-- Introduction -->
         <section class="deckhead">
             <p>
-                Our world-class smoothies are perfect at any time of the day
-                and offer a delicious alternative to sugary and unhealthy snacks!
+                Our world-class smoothies are great at any time of the day
+                and offer a tasty alternative to sugary and unhealthy snacks!
             </p>
         </section>
 
@@ -127,11 +177,12 @@
                     <h2>Watermelon Wonder</h2>
 
                     <p>
-                        Watermelon is a delicious and refreshing fruit
-                        that's also good for you. It is rich in vitamin C,
-                        vitamin A and healthy plant compounds. Its high
-                        water content makes this smoothie refreshing and
-                        hydrating, making it a perfect choice for a warm day.
+                        Watermelon is a delicious and refreshing fruit that's
+                        also good for you. It is high in vitamin C, vitamin A
+                        and many healthy plant compounds, but contains only 60
+                        calories per smoothie. And because watermelon has a
+                        high water content, this smoothie is hydrating and
+                        helps you feel full.
                     </p>
                 </div>
 
@@ -152,12 +203,13 @@
                     <h2>Apple Delight</h2>
 
                     <p>
-                        Apples are an excellent source of fibre and vitamin C.
-                        They also contain natural plant compounds called
-                        polyphenols. The fibre in apples supports healthy
-                        digestion and can help maintain healthy cholesterol
-                        levels. Enjoy the naturally sweet and refreshing
-                        taste of our Apple Delight smoothie!
+                        Apples are an awesome source of fibre and vitamin C.
+                        They also contain polyphenols, which can have numerous
+                        health benefits. Apples have been linked to a lower
+                        risk of heart disease because they contain soluble fibre
+                        that can help lower blood cholesterol. Studies have also
+                        shown that eating apples reduces the risk of type 2
+                        diabetes.
                     </p>
                 </div>
 
@@ -178,12 +230,12 @@
                     <h2>Blueberry Surprise</h2>
 
                     <p>
-                        One of our best-selling smoothies! Blueberries are
-                        loved for their delicious taste and impressive
-                        nutritional value. They are low in calories and
-                        contain antioxidants that help protect the body
-                        against oxidative stress. Enjoy a burst of flavour
-                        with every sip of our Blueberry Surprise!
+                        One of our top sellers. Blueberries are so tasty that
+                        many people consider them their favourite fruit. In
+                        fact, because they are low in calories and incredibly
+                        good for you. Blueberries are often labeled a
+                        superfood. Blueberries have the highest antioxidant
+                        capacity of all the popular fruits and vegetables.
                     </p>
                 </div>
 
@@ -204,17 +256,17 @@
                     <h2>Lemon Luxury</h2>
 
                     <p>
-                        Add some zest to your day with our delicious
-                        Lemon Luxury smoothie! Lemons are rich in vitamin C,
-                        an important antioxidant that supports your immune
-                        system and overall health. With its fresh citrus
-                        flavour, this smoothie is the perfect refreshing
-                        treat whenever you need a little boost!
+                        Add zest to your day with our delicious Lemon Luxury
+                        smoothie. As a citrus fruit, lemons are high in vitamin
+                        C, which is a primary antioxidant that helps reduce
+                        your risk of cardiovascular disease and lowers blood
+                        pressure. Refreshing and energising - that's our Lemony
+                        Luxury smoothie!
                     </p>
                 </div>
 
                 <div class="split-image">
-                    <img src="assets/img/lemon.png"
+                    <img src="assets/img/lemon-removebg-preview.png"
                          alt="Refreshing Lemon Luxury smoothie"
                          loading="lazy">
                 </div>
