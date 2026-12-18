@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdul Samad | Portfolio | Sample Hero Block Layout 4</title>
+    <meta name="description" content="Gallery of hero block layouts.">
+
+    <!-- Preload the hero image so it appears as soon as possible -->
+    <link rel="preload" as="image" href="assets/img/hair.png">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style type="text/tailwindcss">
+
+        /* Paste CSS styles here */
+
+/* ===== Hero (split) ===== */
+
+@layer components {
+
+    .hero {
+        @apply flex w-full items-end overflow-hidden px-6 pt-12 pb-0 md:px-12 lg:px-20;
+    }
+
+    /* Two columns from lg (1024px): image on the left, text on the right,
+       vertically centred. Below lg they stack, image first or text first. */
+    .hero-split-grid {
+        @apply mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-8 lg:grid-cols-[1fr_1.05fr] lg:gap-14;
+    }
+
+    .hero-content {
+        @apply w-full min-w-0 pb-12 lg:pb-16;
+    }
+
+    /* Image: fills its column cleanly at the bottom edge */
+    .hero-split-image {
+        @apply block h-auto w-full object-contain object-bottom;
+    }
+
+    .hero-min-height {
+        @apply min-h-[420px] lg:min-h-[540px];
+    }
+
+    .hero h1 {
+        @apply text-5xl font-normal leading-[1.08] md:text-6xl xl:text-[4.5rem];
+        overflow-wrap: anywhere;
+        white-space: pre-wrap;
+    }
+
+    .hero h2 {
+        @apply mt-5 max-w-xl text-2xl font-normal leading-snug md:text-[1.75rem];
+        overflow-wrap: anywhere;
+        white-space: pre-wrap;
+    }
+
+    /* Buttons: links styled as buttons */
+    .hero-buttons {
+        @apply mt-9 flex flex-wrap gap-4 md:gap-5;
+    }
+
+    .hero-button {
+        @apply inline-flex items-center justify-center gap-2.5 border px-6 py-3 text-base font-semibold no-underline transition-colors duration-200 focus-visible:outline-offset-4;
+    }
+
+    .hero-button-secondary {
+        @apply bg-transparent;
+    }
+
+    /* Google Font styling for hero headings */
+   header h1 {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: -4px;
+    font-weight: 400;
+
+    header h2 {
+        font-family: 'Playfair Display', serif;
+        font-weight: 400;
+    }
+
+
+}
+    </style>
+
+	<!-- Google Fonts -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+
+</head>
+
+
+<body>
+
+        <!-- PASTE the hero block HTML under here -->
+<!-- Hero (split) -->
+<header class="hero hero-min-height bg-[#f7c5cf]">
+    <div class="hero-split-grid">
+
+        <div class="hero-split-media self-end">
+            <img class="hero-split-image" src="assets/img/hair.png" alt="Claire's Hair stylist portrait" fetchpriority="high">
+        </div>
+
+        <div class="hero-content">
+            <span class="mb-5 inline-block rounded-full bg-[#7d66c2] px-4 py-1.5 text-sm font-medium text-white">
+                <strong class="font-bold">10%</strong> off all week
+            </span>
+            <h1 class="text-[#092334]">Claire’s Hair</h1>
+            <h2 class="text-[#162736]">Our team of stylists offer the latest fashions and techniques.</h2>
+            <div class="hero-buttons">
+                <a href="#" class="hero-button hero-button-secondary rounded-md border-[#b5455a] text-[#a63a4f] hover:bg-[#a63a4f]/10">
+                    <span>Our salon</span>
+                    <svg class="size-4 shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m9 18 6-6-6-6"/></svg>
+                </a>
+                <a href="#" class="hero-button rounded-md border-[#a63a4f] bg-[#a63a4f] text-white hover:bg-[#8f2e42]">
+                    <span>Book now</span>
+                    <svg class="size-4 shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m9 18 6-6-6-6"/></svg>
+                </a>
+            </div>
+        </div>
+
+    </div>
+</header>
+
+		<!-- =============== Do not remove anything below this line ================= -->
+
+	<main>
+			<section class="w-full px-6 py-16 md:px-12 md:py-24 text-center">
+				<p class="text-xl"><a href="index-1.html" class="text-blue-800 underline underline-offset-6">Hero Block 1</a> | 
+				<a href="index-2.html" class="text-blue-800 underline underline-offset-6">Hero Block 2</a> | 
+				<a href="index-3.html" class="text-blue-800 underline underline-offset-6">Hero Block 3</a> | 
+				Hero Block 4 | 
+				<a href="index-5.html" class="text-blue-800 underline underline-offset-6">Hero Block 5</a></p>
+		</section>
+
+	</main>
+
+</body>
+</html>

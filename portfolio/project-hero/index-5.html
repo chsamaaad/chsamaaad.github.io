@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&family=Zilla+Slab&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdul Samad | Portfolio | Sample Hero Block Layout 5</title>
+    <meta name="description" content="Gallery of hero block layouts.">
+
+    <!-- Preload the hero image so it appears as soon as possible -->
+    <link rel="preload" as="image" href="assets/img/ui-designer.jpg">
+
+    <!-- Tailwind CSS v4 Browser CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&family=Zilla+Slab&display=swap" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+
+        /* Paste CSS styles here */
+/* ===== Hero (split) ===== */
+
+@layer components {
+
+    .hero {
+        @apply flex w-full items-stretch overflow-hidden;
+    }
+
+    .hero-split-grid {
+        @apply grid w-full grid-cols-1 items-stretch lg:grid-cols-2;
+    }
+
+    .hero-content {
+        @apply flex w-full min-w-0 flex-col justify-center px-8 py-16 md:px-16 lg:px-20 xl:px-24;
+    }
+
+    .hero-split-media {
+        @apply relative min-h-[380px] w-full overflow-hidden lg:min-h-full;
+    }
+
+    /* Image: fills its column cleanly */
+    .hero-split-image {
+        @apply block h-full w-full object-cover object-top;
+    }
+
+    .hero-min-height {
+        @apply min-h-[480px] lg:min-h-[78vh];
+    }
+
+    .hero h1 {
+        @apply text-6xl font-normal leading-[1.02] md:text-7xl xl:text-[5.25rem];
+        overflow-wrap: anywhere;
+        white-space: pre-wrap;
+    }
+
+    .hero h2 {
+        @apply mt-5 max-w-md text-xl font-normal leading-snug md:text-2xl lg:text-[1.65rem];
+        overflow-wrap: anywhere;
+        white-space: pre-wrap;
+    }
+
+    /* Buttons: links styled as buttons */
+    .hero-buttons {
+        @apply mt-9 flex flex-wrap gap-4 md:gap-5;
+    }
+
+    .hero-button {
+        @apply inline-flex items-center justify-center gap-2.5 border-2 border-transparent px-6 py-3 text-base font-semibold no-underline transition-colors duration-200 focus-visible:outline-offset-4;
+    }
+
+    .hero-button-secondary {
+        @apply bg-transparent;
+    }
+
+    header h1 {
+        font-family: 'Barlow Condensed', sans-serif;
+        font-weight: 600;
+        letter-spacing: 3px;
+    }
+
+    header h2 {
+        font-family: 'Zilla Slab', serif;
+        font-weight: 400;
+    }
+
+    .eyebrow-wave {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='8' viewBox='0 0 16 8'%3E%3Cpath d='M0 6 L4 2 L8 6 L12 2 L16 6' fill='none' stroke='%234ade80' stroke-width='1.75'/%3E%3C/svg%3E");
+        background-repeat: repeat-x;
+        background-position: left bottom;
+        background-size: 16px 8px;
+        padding-bottom: 10px;
+    }
+
+}
+
+header h1 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 600;
+    letter-spacing: 4px;
+}
+ 
+header h2 {
+    font-family: 'Zilla Slab', serif;
+    font-weight: 400;
+}
+
+    </style>
+
+</head>
+
+
+<body>
+
+<!-- Hero (split) -->
+<header class="hero hero-min-height bg-black">
+    <div class="hero-split-grid">
+
+        <div class="hero-content">
+            <div class="mb-5 inline-block self-start eyebrow-wave">
+                <span class="text-xs font-semibold uppercase tracking-[0.28em] text-white">JENNIFER CHANG</span>
+            </div>
+            <h1 class="uppercase text-[#38e07f]">UI DESIGNER</h1>
+            <h2 class="text-white/95">Creating human-friendly interfaces for
+mobile and web apps.</h2>
+            <div class="hero-buttons">
+                <a href="#" class="hero-button hero-button-secondary rounded-md border-white/70 text-white hover:border-white hover:bg-white/10">
+                    <i class="fa-solid fa-folder text-sm" aria-hidden="true"></i>
+                    <span>Recent work</span>
+                </a>
+                <a href="#" class="hero-button rounded-md bg-[#4ade80] text-slate-950 hover:bg-[#22c55e]">
+                    <i class="fa-regular fa-envelope text-sm" aria-hidden="true"></i>
+                    <span>Hire me</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-split-media">
+            <img class="hero-split-image" src="assets/img/ui-designer.jpg" alt="Jennifer Chang UI Designer" fetchpriority="high">
+        </div>
+
+    </div>
+</header>
+
+        <!-- =============== Do not remove anything below this line ================= -->
+
+	<main>
+			<section class="w-full px-6 py-16 md:px-12 md:py-24 text-center">
+				<p class="text-xl"><a href="index-1.html" class="text-blue-800 underline underline-offset-6">Hero Block 1</a> | 
+				<a href="index-2.html" class="text-blue-800 underline underline-offset-6">Hero Block 2</a> | 
+				<a href="index-3.html" class="text-blue-800 underline underline-offset-6">Hero Block 3</a> | 
+				<a href="index-4.html" class="text-blue-800 underline underline-offset-6">Hero Block 4</a> | 
+				Hero Block 5</p>
+		</section>
+
+	</main>
+
+</body>
+</html>
