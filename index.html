@@ -1,12 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Preload hero image -->
+    <link rel="preload" href="assets/img/hero-image.png" as="image">
+    
+
     <!-- Abdul Samad 77951 -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Abdul Samad 77951 | Front-End Developer Portfolio</title>
     <meta name="description" content="Portfolio of Abdul Samad, a front-end developer building responsive, human-friendly websites. View recent projects and get in touch.">
+
+    <!-- Google Fonts: Roboto -->
+     
+   
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <!-- Favicons (Home page uses assets/...) -->
+    
+<link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicons/apple-touch-icon.png">    
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicons/favicon-32x32.png">    
+<link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicons/favicon-16x16.png">    
+<link rel="manifest" href="assets/img/favicons/site.webmanifest">
+
 
     <!-- Google Analytics: replace G-XXXXXXXXXX with your own Measurement ID -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
@@ -35,7 +55,18 @@
 
     <style type="text/tailwindcss">
 
-        /* Paste all CSS styles here */
+/* ===== Base Typography ===== */
+
+@layer base {
+
+    html,
+    body {
+        font-family: "Roboto", sans-serif;
+        font-optical-sizing: auto;
+        font-variation-settings: "wdth" 100;
+    }
+
+}
 
 /* ===== Navbar ===== */
 
@@ -182,7 +213,6 @@
     }
 
 }
-
 
 /* ===== Three-column section ===== */
 
@@ -412,7 +442,6 @@
         white-space: pre-wrap;
     }
 
-
     /* Badge: a short label above the H2. Its shape, weight and
        colours are classes in the HTML. */
     .three-col-badge {
@@ -426,7 +455,6 @@
     }
 
 }
-
 
 /* ===== Footer ===== */
 
@@ -527,7 +555,6 @@
 
     <!-- Styles for Cookie Consent Popup Message  -->
     <link href="https://cdn.jsdelivr.net/npm/cookieconsent@3/build/cookieconsent.min.css" rel="stylesheet">
-
 </head>
 
 <body>
@@ -569,7 +596,7 @@
         </div>
 
         <div class="hero-split-media">
-            <img class="hero-split-image" src="assets/img/home-page.jpg" alt="Home Page image" fetchpriority="high">
+           <img class="hero-split-image" src="assets/img/home-page.jpg" alt="Hero image" fetchpriority="high">
         </div>
 
     </div>
@@ -647,6 +674,7 @@
                     <li><a href="store/index.html" class="site-footer-link text-sky-300 hover:text-sky-100">Store</a></li>
                     <li><a href="contact/index.html" class="site-footer-link text-sky-300 hover:text-sky-100">Contact</a></li>
                     <li><a href="privacy.html" class="site-footer-link text-sky-300 hover:text-sky-100">Legal &amp; Privacy</a></li>
+                    <li><a href="404.html" class="site-footer-link text-sky-300 hover:text-sky-100">404 Page</a></li>
                 </ul>
             </nav>
             <ul class="site-footer-social" aria-label="Social media">
